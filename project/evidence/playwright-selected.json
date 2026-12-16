@@ -1,0 +1,265 @@
+{
+  "stats": {
+    "startTime": "2026-12-16T09:18:42.141Z",
+    "duration": 26239.981,
+    "expected": 23,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "title": "SM-01 Home page loads clean @smoke",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 2108
+        }
+      ]
+    },
+    {
+      "title": "NAV-04 Nav usable on a phone",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 2181
+        }
+      ]
+    },
+    {
+      "title": "LANG-03 Document language updates",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1865
+        }
+      ]
+    },
+    {
+      "title": "LANG-04 CV download switches to the German PDF and back",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1741
+        }
+      ]
+    },
+    {
+      "title": "PDF-01 English PDF downloads and is valid @smoke",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1321
+        }
+      ]
+    },
+    {
+      "title": "PDF-02 German PDF downloads and is valid @smoke",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1649
+        }
+      ]
+    },
+    {
+      "title": "CAR-02 Selecting a role shows its detail",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1536
+        }
+      ]
+    },
+    {
+      "title": "SKL-01 All skill groups render",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1246
+        }
+      ]
+    },
+    {
+      "title": "SKL-02 Search filters the skills",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1364
+        }
+      ]
+    },
+    {
+      "title": "SKL-03 No-match search degrades gracefully",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1423
+        }
+      ]
+    },
+    {
+      "title": "LIV-05 Each check shows its real Playwright spec and links the CI report",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 14988
+        }
+      ]
+    },
+    {
+      "title": "PRF-05 Missing data shows an honest empty state",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1077
+        }
+      ]
+    },
+    {
+      "title": "DOM-01 Bubble opens its explanation",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1253
+        }
+      ]
+    },
+    {
+      "title": "PRJ-02 Cards expand and collapse",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 2043
+        }
+      ]
+    },
+    {
+      "title": "CRD-02 Contact list is complete and functional",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1021
+        }
+      ]
+    },
+    {
+      "title": "RSP-01 Phone layout at 390px",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 913
+        }
+      ]
+    },
+    {
+      "title": "RSP-02 Desktop layout at 1280px",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 872
+        }
+      ]
+    },
+    {
+      "title": "RSP-04 Accessible names and states",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1062
+        }
+      ]
+    },
+    {
+      "title": "A11Y-02 Career Gantt bars use valid ARIA",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1007
+        }
+      ]
+    },
+    {
+      "title": "RSP-05 Controls work on a phone @mobile",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 957
+        }
+      ]
+    },
+    {
+      "title": "RSP-05 Controls work on a phone @mobile",
+      "profile": "mobile",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 1100
+        }
+      ]
+    },
+    {
+      "title": "SKL-07 API projects are distinct from job evidence in English and German @mobile",
+      "profile": "desktop",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 2309
+        }
+      ]
+    },
+    {
+      "title": "SKL-07 API projects are distinct from job evidence in English and German @mobile",
+      "profile": "mobile",
+      "outcome": "expected",
+      "runs": [
+        {
+          "status": "passed",
+          "durationMs": 2533
+        }
+      ]
+    }
+  ]
+}
