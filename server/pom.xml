@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>local</groupId><artifactId>shaft-mcp-runner</artifactId><version>1.0</version>
+  <packaging>jar</packaging>
+  <properties><maven.compiler.source>25</maven.compiler.source><maven.compiler.target>25</maven.compiler.target></properties>
+  <dependencies>
+    <dependency>
+      <groupId>io.github.shafthq</groupId>
+      <artifactId>shaft-mcp</artifactId>
+      <version>10.4.20261213</version>
+    </dependency>
+  </dependencies>
+</project>
