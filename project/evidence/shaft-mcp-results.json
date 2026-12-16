@@ -1,0 +1,124 @@
+{
+  "serverInfo": {
+    "name": "shaft-mcp",
+    "version": "10.4.20261213"
+  },
+  "evidence": [
+    {
+      "profile": "desktop",
+      "id": "SMOKE-EN",
+      "status": "passed",
+      "actual": "Mohamed\nGhazal"
+    },
+    {
+      "profile": "desktop",
+      "id": "LANG-DE-AND-PERSIST",
+      "status": "passed",
+      "actual": "EN → DE → reload (DE) → EN"
+    },
+    {
+      "profile": "desktop",
+      "id": "THEME-TOGGLE-AND-PERSIST",
+      "status": "passed",
+      "actual": "light → dark → reload (dark) → light"
+    },
+    {
+      "profile": "desktop",
+      "id": "NAV-CAREER",
+      "status": "passed",
+      "actual": "Career anchor is active"
+    },
+    {
+      "profile": "desktop",
+      "id": "CAREER-ROLES",
+      "status": "passed",
+      "actual": {
+        "n": 6,
+        "title": "Test Automation Team Lead",
+        "next": "Senior Configuration Controller and Release Manager"
+      }
+    },
+    {
+      "profile": "desktop",
+      "id": "PROJECT-EXPAND-COLLAPSE",
+      "status": "passed",
+      "actual": "8 initially collapsed, first expands and collapses"
+    },
+    {
+      "profile": "desktop",
+      "id": "CONTACT-AND-PDF-LINKS",
+      "status": "passed",
+      "actual": "Email link and language-specific CV download targets present"
+    },
+    {
+      "profile": "desktop",
+      "id": "LIVE-TEST",
+      "status": "passed",
+      "actual": "✓ 10 of 10 passed\nresults come from this page, live"
+    },
+    {
+      "profile": "desktop",
+      "id": "SCREENSHOT",
+      "status": "passed",
+      "actual": "evidence/desktop.png"
+    },
+    {
+      "profile": "mobile-width",
+      "id": "SMOKE-EN",
+      "status": "passed",
+      "actual": "Mohamed\nGhazal"
+    },
+    {
+      "profile": "mobile-width",
+      "id": "LANG-DE-AND-PERSIST",
+      "status": "passed",
+      "actual": "EN → DE → reload (DE) → EN"
+    },
+    {
+      "profile": "mobile-width",
+      "id": "THEME-TOGGLE-AND-PERSIST",
+      "status": "passed",
+      "actual": "light → dark → reload (dark) → light"
+    },
+    {
+      "profile": "mobile-width",
+      "id": "NAV-CAREER",
+      "status": "passed",
+      "actual": "Career anchor is active"
+    },
+    {
+      "profile": "mobile-width",
+      "id": "CAREER-ROLES",
+      "status": "passed",
+      "actual": {
+        "n": 6,
+        "title": "Test Automation Team Lead",
+        "next": "Senior Configuration Controller and Release Manager"
+      }
+    },
+    {
+      "profile": "mobile-width",
+      "id": "PROJECT-EXPAND-COLLAPSE",
+      "status": "passed",
+      "actual": "8 initially collapsed, first expands and collapses"
+    },
+    {
+      "profile": "mobile-width",
+      "id": "CONTACT-AND-PDF-LINKS",
+      "status": "passed",
+      "actual": "Email link and language-specific CV download targets present"
+    },
+    {
+      "profile": "mobile-width",
+      "id": "LIVE-TEST",
+      "status": "passed",
+      "actual": "✓ 10 of 10 passed\nresults come from this page, live"
+    },
+    {
+      "profile": "mobile-width",
+      "id": "SCREENSHOT",
+      "status": "passed",
+      "actual": "evidence/mobile-width.png"
+    }
+  ]
+}
